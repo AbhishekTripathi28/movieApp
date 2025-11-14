@@ -41,3 +41,12 @@ app-example
 # generated native folders
 /ios
 /android
+
+
+# env file 
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*
